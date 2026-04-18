@@ -1,0 +1,19 @@
+{
+  "voc_root": "dataset_seg/VOCdevkit/VOC2012",
+  "fold": 3,
+  "shot": 1,
+  "image_size": 473,
+  "encoder": "dinov3_vits16plus",
+  "decoder": "hdmnet",
+  "hidden_dim": 256,
+  "num_stages": 3,
+  "epochs": 50,
+  "batch_size": 4,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "seed": 42,
+  "log_dir": "logs_fss",
+  "exp_name": "EXP-003_dinov3_vits16plus_hdmnet_fold3_1shot",
+  "device": "cuda:0",
+  "exp_dir": "logs_fss/EXP-003_dinov3_vits16plus_hdmnet_fold3_1shot"
+}

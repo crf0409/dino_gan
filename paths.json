@@ -1,0 +1,12 @@
+{
+  "datasets": [
+    "/home/siton02/md0/crf/dino_gan/dataset/Blueberry Bruising Segmentation Dataset/Blueberry Bruising Segmentation Dataset",
+    "/home/siton02/md0/crf/dino_gan/dataset/Blueberry Cluster Detection Dataset/Blueberry Cluster Detection Dataset",
+    "/home/siton02/md0/crf/dino_gan/dataset/Blueberry Maturity Dataset/Blueberry Maturity Dataset/Blueberry_maturiety",
+    "/home/siton02/md0/crf/dino_gan/dataset/Blueberry Segmentation Dataset/Blueberry Segmentation Dataset/Blueberry-seg with SAM/1-seg-1",
+    "/home/siton02/md0/crf/dino_gan/dataset/MARS-Peanut-Detection/MARS-Peanut-Detection/peanut_citra_v3/peanut_citra_v3",
+    "/home/siton02/md0/crf/dino_gan/dataset/MARS-Peanut-Detection/MARS-Peanut-Detection/peanut_tifton_citra_all/peanut_tifton_citra_all",
+    "/home/siton02/md0/crf/dino_gan/dataset/MARS-Peanut-Detection/MARS-Peanut-Detection/peanut_tifton_patch/peanut_tifton_patch",
+    "/home/siton02/md0/crf/dino_gan/dataset/Peanut_Segmentation_Dataset"
+  ]
+}
